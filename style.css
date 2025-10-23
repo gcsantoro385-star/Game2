@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    font-family: 'Press Start 2P', cursive;
+    color: #fff;
+    overflow: hidden;
+}
+canvas {
+    background-color: #000;
+    border: 4px solid #fff;
+    box-shadow: 0 0 20px #00ffff;
+}
+#game-container {
+    text-align: center;
+}
+h1 {
+    color: #ffff00;
+    text-shadow: 3px 3px 0px #ff00ff;
+    margin-bottom: 10px;
+}
